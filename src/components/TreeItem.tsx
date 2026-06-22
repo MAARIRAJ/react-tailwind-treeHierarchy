@@ -101,7 +101,8 @@ const TreeItem: React.FC<TreeItemProps> = ({
       )),
     [item.children, open, level, activeIds, toggleActive]
   );
-
+ 
+  
   return (
     <div className="relative w-full">
       {/* Vertical connector line */}
